@@ -900,12 +900,24 @@
         "gvt1-cn.com",
         "gvt2-cn.com",
         "ggpht.cn",
-        "ads.youtube.com",
-        ".google.com"
+        "ads.youtube.com"
       ],
       "domain_regex": [
         "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
         "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
+      ]
+    },
+    {
+      "type": "logical",
+      "mode": "and",
+      "rules": [
+        {
+          "domain_suffix": [".google.com"],
+        },
+        {
+          "domain": ["www.google.com"],
+          "invert": true
+        }
       ]
     }
   ]
